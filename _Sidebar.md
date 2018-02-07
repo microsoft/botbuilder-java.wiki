@@ -8,7 +8,7 @@
 
 ### News
 - [Roadmap](Roadmap)
-- [Releases](https://github.com/Microsoft/botbuilder-python/releases)
+- [Releases](https://github.com/Microsoft/botbuilder-java/releases)
 
 ### Other Languages
 - [botbuilder-dotnet](https://github.com/Microsoft/botbuilder-dotnet)
