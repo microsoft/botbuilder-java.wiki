@@ -13,7 +13,7 @@
 ### Other Languages
 - [botbuilder-dotnet](https://github.com/Microsoft/botbuilder-dotnet)
 - [botbuilder-js](https://github.com/Microsoft/botbuilder-js)
-- [botbuilder-java](https://github.com/Microsoft/botbuilder-java)
+- [botbuilder-python](https://github.com/Microsoft/botbuilder-python)
 
 ### Tools and Services
 - [Bot Framework Portal](https://dev.botframework.com/)
