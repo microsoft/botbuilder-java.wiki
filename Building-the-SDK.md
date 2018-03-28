@@ -23,6 +23,6 @@ mvn clean install
 mvn exec:java -pl samples/bot-connector-sample
 ```
 
-To test the sample run the Bot Framework Emulator and connect to your bot. Make sure the AppId and Password you set in the emulator correspond to those in the sample code.
+To test the sample run the [Bot Framework Emulator](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-debug-emulator) and connect to your bot. Make sure the AppId and Password you set in the emulator correspond to those in the sample code.
 
 
