@@ -2,6 +2,7 @@
 
 ## Bot Builder Java
 - [Home](Home)
+- [Building the SDK](building-the-sdk)
 
 ### Bot Building Basics
 - [Overview](Overview)
