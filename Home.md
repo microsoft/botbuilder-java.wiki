@@ -124,4 +124,4 @@ public class App {
 }
 ```
 
-If you are using Maven you can copy the pom.xml file from the samples folder in this repo. Once you have started running your executable, start the Bot Framework Emulator and connect to your bot by using http://localhost:3978/api/messages
+If you are using Maven you can copy the pom.xml file from the samples folder in this repo. Once you have started running your executable, start the Bot Framework Emulator and connect to your bot by using `http://localhost:3978/api/messages`
