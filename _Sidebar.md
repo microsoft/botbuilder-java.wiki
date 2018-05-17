@@ -4,9 +4,6 @@
 - [Home](Home)
 - [Building the SDK](building-the-sdk)
 
-### Bot Building Basics
-- [Overview](Overview)
-
 ### News
 - [Roadmap](Roadmap)
 - [Releases](https://github.com/Microsoft/botbuilder-java/releases)
