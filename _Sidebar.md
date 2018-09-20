@@ -23,6 +23,5 @@
 - [LUIS](https://www.luis.ai/home)
 - [QnA Maker](https://qnamaker.ai/)
 
-
 ### FAQs
 - [FAQ](FAQ)

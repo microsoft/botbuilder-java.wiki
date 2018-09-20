@@ -11,13 +11,13 @@ Legend of annotations:
 | :triangular_flag_on_post: | postponed |
 
 ## December 2018 (4.2.x) 
-- Bring Java to parity with C# and Java Sctipt )
-- Regression tests across Java/ Python
-- Date time lib for Python/ Java
-- State management in Python/ Java
-- LUIS and QnA recognizer for Python
+- Bring Java to parity with C# and JavaSctipt
+- Regression tests across Java
+- Date time lib for Java
+- State management in Java
+- LUIS and QnA recognizer for Java
 - Middleware infrastructure for Java
-- 'core' samples available for Python/ Java
+- 'core' samples available for Java
 - Final docs, samples and UA content
 
 ## August 2018
