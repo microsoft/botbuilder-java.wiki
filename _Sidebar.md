@@ -3,10 +3,14 @@
 ## Bot Builder Java
 - [Home](Home)
 - [Building the SDK](building-the-sdk)
-
-### News
 - [Roadmap](Roadmap)
 - [Releases](https://github.com/Microsoft/botbuilder-java/releases)
+
+## Contributing
+- [How to Contribute](How-to-Contribute)
+- [Submiting Bugs and Suggestions](Submitting-Bugs-and-Suggestions)
+- [Feedback Channels and asking questions](Feedback-Channels)
+- [Conrtibutor License Agreement](Contributer-License-Agreement)
 
 ### Other Languages
 - [botbuilder-dotnet](https://github.com/Microsoft/botbuilder-dotnet)
@@ -14,10 +18,11 @@
 - [botbuilder-python](https://github.com/Microsoft/botbuilder-python)
 
 ### Tools and Services
-- [Bot Framework Portal](https://dev.botframework.com/)
+- [Azure Bot Service Portal](https://portal.azure.com/#create/Microsoft.BotServiceSdkGalleryPackage)
 - [Bot Framework Emulator](https://docs.microsoft.com/en-us/bot-framework/bot-service-debug-emulator) - ([download](https://github.com/Microsoft/BotFramework-Emulator/releases))
 - [LUIS](https://www.luis.ai/home)
 - [QnA Maker](https://qnamaker.ai/)
+
 
 ### FAQs
 - [FAQ](FAQ)
