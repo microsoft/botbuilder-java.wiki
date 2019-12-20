@@ -14,6 +14,7 @@ Legend of annotations:
 - Java botbuilder parity with C# 4.6.x
 - Java connector parity with C# 4.6.x
 - Java schema parity with C# 4.6.x
+- Azure Gov support
 - New samples based on Spring Boot
 
 ## December 2018 (4.2.x) 
