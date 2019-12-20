@@ -19,14 +19,13 @@ cd botbuilder-java
 
 Now at the command prompt type:
 ```bash
-mvn package
+mvn clean install
 ```
 
 ## Build and test locally
 Maven will run the tests as part of the build but if you want to also build and run the connector sample you can do that with the following:
 ```bash
-mvn clean install
-mvn exec:java -pl samples/bot-connector-sample
+mvn exec:java -pl samples/02.echo-bot
 ```
 
 To test the sample run the [Bot Framework Emulator](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-debug-emulator) and connect to your bot. Make sure the AppId and Password you set in the emulator correspond to those in the sample code.
