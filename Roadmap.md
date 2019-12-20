@@ -10,7 +10,7 @@ Legend of annotations:
 | :muscle: | stretch goal |
 | :triangular_flag_on_post: | postponed |
 
-## December 2019 (4.6.0preview3)
+## October 2019 (4.6.0preview3)
 - Java botbuilder parity with C# 4.6.x
 - Java connector parity with C# 4.6.x
 - Java schema parity with C# 4.6.x
