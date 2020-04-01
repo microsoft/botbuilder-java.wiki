@@ -10,6 +10,9 @@ Legend of annotations:
 | :muscle: | stretch goal |
 | :triangular_flag_on_post: | postponed |
 
+## May 2020 (4.6.0.preview4)
+- Teams support (schema, connector, and botbuilder)
+
 ## October 2019 (4.6.0preview3)
 - Java botbuilder parity with C# 4.6.x
 - Java connector parity with C# 4.6.x
