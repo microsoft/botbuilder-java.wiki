@@ -22,5 +22,5 @@ Now at the command prompt type:
 mvn clean install
 ```
 
-## Build and test samples
+## Build and run samples
 The samples are includes in the Java SDK repo.  Each is a stand alone Maven project.  You can open an run each in your IDE of choice, or use Maven to build and run from the command line.  Please refer to the README located in each sample folder for details.
